@@ -4,7 +4,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 ruby "3.3.4"
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
-gem "rails", "> 7.1", "< 7.2"
+gem "rails", ">= 7.1.5.2", "< 7.2"
 # Use postgresql as the database for Active Record
 # pg 1.5 introduces a deprecation warning that hasn't been fixed in Rails yet
 gem "pg", "< 1.6"
@@ -40,7 +40,7 @@ gem "business", "~> 2.3"
 gem "date_validator"
 
 gem "api_error_handler"
-gem "json-schema", "~> 4.3.1"
+gem "json-schema", "~> 5.0.0"
 
 # Seeding tools
 gem "dibber"
@@ -76,7 +76,7 @@ group :development, :test do
   gem "rack-mini-profiler", require: false
   gem "rspec_junit_formatter"
   gem "rspec-rails", "~> 7.0"
-  gem "rswag-specs"
+  gem "rswag-specs", ">= 2.15.0"
   gem "rubocop-govuk", require: false
   gem "rubocop-performance"
 
@@ -104,7 +104,7 @@ group :development do
 end
 
 group :test do
-  gem "cucumber-rails", require: false
+  gem "cucumber-rails", ">= 3.0.1", require: false
   gem "database_cleaner"
   gem "shoulda-matchers"
   gem "simplecov"
@@ -112,7 +112,7 @@ group :test do
   gem "simplecov-rcov"
   gem "super_diff"
   gem "vcr"
-  gem "webmock", ">= 3.13.0"
+  gem "webmock", ">= 3.24.0"
 end
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
